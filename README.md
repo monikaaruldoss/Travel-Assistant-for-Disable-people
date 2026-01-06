@@ -1,5 +1,11 @@
 # Travel Assistant for Disabled People
 
+![Expo](https://img.shields.io/badge/Expo-50.0-blue?logo=expo)
+![React Native](https://img.shields.io/badge/React%20Native-0.73-61DAFB?logo=react)
+![Platforms](https://img.shields.io/badge/Platforms-iOS%20%7C%20Android%20%7C%20Web-informational)
+![License](https://img.shields.io/badge/License-MIT-green.svg)
+![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)
+
 An inclusive, voice-first packing assistant built with Expo/React Native. It generates personalized packing lists by disability profile and trip details, supports hands-free voice commands, and includes strong accessibility features (screen reader guidance, haptics, clear visuals).
 
 ## ✨ Highlights

@@ -1,10 +1,10 @@
-# Disability Travel App - Advanced Accessible Packing Assistant
+# Travel Assistant for Disabled People
 
-An inclusive, voice-first packing list application for travelers with disabilities, featuring **intelligent voice commands**, **natural language processing**, **modern UI design**, and **comprehensive accessibility**.
+An inclusive, voice-first packing assistant built with Expo/React Native. It generates personalized packing lists by disability profile and trip details, supports hands-free voice commands, and includes strong accessibility features (screen reader guidance, haptics, clear visuals).
 
-## ✨ Latest Enhancements (v2.0)
+## ✨ Highlights
 
-### 🎤 Advanced Voice Command System
+### 🎤 Advanced Voice Commands
 - **20+ Voice Patterns**: "Pack passport", "Show medical items", "Find charger", etc.
 - **Natural Language Processing**: Understands multiple ways to say the same thing
 - **Intelligent Item Matching**: "Confirm port" finds "Passport" (fuzzy matching)
@@ -13,7 +13,7 @@ An inclusive, voice-first packing list application for travelers with disabiliti
 - **Search & Find**: "Find my phone charger" with location info
 - **Status Queries**: "How many items packed", "What do I still need"
 
-### 🎨 Modern UI Design
+### 🎨 Modern UI
 - **Gradient Backgrounds**: Purple gradient with starfield animation
 - **Advanced Shadows**: Proper elevation system with 3 shadow levels
 - **Smooth Animations**: Twinkling stars and shooting stars background
@@ -21,7 +21,7 @@ An inclusive, voice-first packing list application for travelers with disabiliti
 - **Responsive Layouts**: Cards, modals, and sections with modern styling
 - **Typography Hierarchy**: Clear font sizes and weights for readability
 
-### ♿ Full Accessibility Support
+### ♿ Accessibility
 - **Visual Impairment**: Complete voice guidance, audio announcements
 - **Hearing Impairment**: Visual feedback, camera-based confirmation, text-only mode
 - **Motor Impairment**: Hands-free voice control, batch operations
@@ -29,7 +29,7 @@ An inclusive, voice-first packing list application for travelers with disabiliti
 
 ## 🎯 Core Features
 
-### 1. 🔐 Authentication
+### 1) 🔐 Authentication
 - User ID and password login
 - Guest login option
 - Demo accounts available
@@ -37,7 +37,7 @@ An inclusive, voice-first packing list application for travelers with disabiliti
 - Camera permission configuration
 - Language selection (6 languages)
 
-### 2. 🎤 Voice Command System
+### 2) 🎤 Voice Command System
 **Display Commands:**
 - "Show my packing list" / "Read items"
 - "Show medical items" / "Display clothing category"
@@ -54,7 +54,7 @@ An inclusive, voice-first packing list application for travelers with disabiliti
 - "Help" / "Show commands"
 - "Logout" / "Exit"
 
-### 3. ⚙️ Customization Settings
+### 3) ⚙️ Customization Settings
 - Communication style (Voice/Text/Both)
 - Accessibility features (voice, haptic, visual)
 - Display settings (font, contrast)
@@ -62,7 +62,7 @@ An inclusive, voice-first packing list application for travelers with disabiliti
 - Language selection
 - Voice rate/pitch control
 
-### 4. 📋 Intelligent Packing Lists
+### 4) 📋 Intelligent Packing Lists
 - **8 Categories**:
   - Essential Documents
   - Medical & Health
@@ -77,7 +77,7 @@ An inclusive, voice-first packing list application for travelers with disabiliti
 - **Status Tracking**: Mark items as packed
 - **Visual Confirmation**: Camera-based or text input
 
-### 5. 🆘 Emergency Features
+### 5) 🆘 Emergency Features
 - Emergency contacts (name + phone)
 - Quick-call buttons (112/102/100)
 - Family contact information
@@ -129,7 +129,7 @@ An inclusive, voice-first packing list application for travelers with disabiliti
 - **Accessibility First**: Full accessibility features built-in
 - **Real-time Updates**: Items update instantly when marked as packed
 
-## Prerequisites
+### Prerequisites
 
 Before running this app, you need to install:
 
@@ -141,9 +141,9 @@ Before running this app, you need to install:
    - iOS: Download from App Store
    - Android: Download from Google Play Store
 
-## Quick Start
+### Quick Start
 
-### Option 1: Automated Setup (Recommended)
+Option 1: Automated Setup (Recommended)
 
 ```bash
 cd "/Users/monika_aruldoss/Downloads/DT Project"
@@ -152,7 +152,7 @@ cd "/Users/monika_aruldoss/Downloads/DT Project"
 
 This will check prerequisites and install all dependencies automatically.
 
-### Option 2: Manual Setup
+Option 2: Manual Setup
 
 ```bash
 # Navigate to project directory
@@ -167,7 +167,7 @@ npm start
 
 ## 🚀 Running the App
 
-### On Physical Device (Easiest for Testing)
+### On Physical Device (Easiest)
 
 1. Install **Expo Go** app on your phone
 2. Run: `npm start`
@@ -176,7 +176,7 @@ npm start
    - **Android**: Expo Go app
 4. The app will load on your device!
 
-### On iOS Simulator (Mac only)
+### On iOS Simulator (macOS)
 
 ```bash
 npm run ios
@@ -204,7 +204,7 @@ npm run web
 
 Opens automatically in your default browser. Best for quick testing!
 
-## 📱 How to Use the App
+## 🧭 How to Use
 
 1. **View Your Packing List**: App loads with 5 personalized items
 2. **Confirm Items**: Tap "Confirm Item" to verify packing
@@ -213,7 +213,7 @@ Opens automatically in your default browser. Best for quick testing!
 5. **Feel Vibration**: Device vibrates on success/error
 6. **Accessibility**: Enable VoiceOver/TalkBack for voice guidance
 
-## Project Structure
+## 🗂 Project Structure
 
 ```
 DT Project/
@@ -230,7 +230,7 @@ DT Project/
 └── assets/              # Images and icons
 ```
 
-## Testing the Python Backend
+## 🐍 Test the Python Logic
 
 You can test the Python backend independently:
 
@@ -249,14 +249,14 @@ python3
 >>> print(result)
 ```
 
-## How to Use the App
+## ℹ️ Tips
 
 1. **View Your Packing List**: The app loads a personalized list based on your profile
 2. **Confirm Items**: Tap "Confirm Item" to simulate camera-based verification
 3. **Haptic Feedback**: Feel vibrations for confirmations and errors
 4. **Accessibility**: Enable VoiceOver/TalkBack for voice guidance
 
-## Troubleshooting
+## 🧰 Troubleshooting
 
 ### "command not found: npm"
 - Install Node.js following Step 1 above
@@ -267,7 +267,7 @@ python3
 ### Expo won't start
 - Clear the cache: `npx expo start -c`
 
-## Next Steps
+## 🛣 Roadmap
 
 - Add real camera integration using `expo-camera`
 - Implement Flask/FastAPI backend for Python functions
@@ -275,8 +275,38 @@ python3
 - Integrate with real database (PostgreSQL/MongoDB)
 - Deploy to App Store and Google Play
 
-## Support
+## 📎 Support
 
-For issues or questions, refer to:
-- Expo Documentation: https://docs.expo.dev/
-- React Native Documentation: https://reactnative.dev/
+For issues or questions:
+- Expo Docs: https://docs.expo.dev/
+- React Native Docs: https://reactnative.dev/
+
+---
+
+## 📸 Screenshots
+
+Add screenshots or a short GIF here to showcase the UI. Example:
+
+![App preview](assets/favicon.png)
+
+---
+
+## 🏷 Recommended Repo Metadata
+
+Set these in the GitHub repo “About” panel to improve discovery:
+- Description: Accessible travel packing assistant with voice commands (Expo/React Native)
+- Topics: `react-native`, `expo`, `accessibility`, `a11y`, `voice-assistant`, `nlp`, `packing-list`, `travel`, `assistive-technology`
+- Website: If you publish a demo or docs site, set it here.
+
+If you prefer CLI:
+
+```bash
+# Install GitHub CLI first: brew install gh && gh auth login
+gh repo edit --description "Accessible travel packing assistant with voice commands (Expo/React Native)"
+gh repo edit --add-topic react-native --add-topic expo --add-topic accessibility --add-topic a11y \
+  --add-topic voice-assistant --add-topic nlp --add-topic packing-list --add-topic travel --add-topic assistive-technology
+```
+
+## ⭐ Pin on Your Profile
+
+Go to your GitHub profile → Customize your pins → select "Travel-Assistant-for-Disable-people" → Save.
